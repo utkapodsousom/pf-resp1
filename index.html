@@ -1,0 +1,681 @@
+<!DOCTYPE html><html><head>
+    <meta charset="utf-8">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Laser&nbsp;Brush</title>
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/fontfaceobserver.js"></script>
+    <script>
+      !(function() {
+        if (
+          ((document.documentElement.className += " wf-inactive"),
+          sessionStorage.foutFontsLoaded)
+        )
+          return (
+            document.documentElement.classList.remove("wf-inactive"),
+            document.documentElement.classList.add("wf-active")
+          );
+        var e = new FontFaceObserver("Roboto", {});
+        Promise.all([e.load()]).then(function() {
+          document.documentElement.classList.remove("wf-inactive"),
+            document.documentElement.classList.add("wf-active"),
+            (sessionStorage.foutFontsLoaded = !0);
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <!--[if IE
+      ]><p class="browserupgrade">
+        You are using an <strong>outdated</strong> browser. Please
+        <a href="http://browsehappy.com/">upgrade your browser</a> to improve
+        your experience.
+      </p><!
+    [endif]-->
+    <div class="mk-wrapper">
+      <header class="header">
+        <div class="header__topbar">
+          <div class="header__cta">
+            <p>anim 50% est sunt eu<span>Duis mollit</span></p>
+            <a href="#order-form" class="header__button">occaecat ipsum</a>
+          </div>
+        </div>
+        <div class="header__menubar menubar">
+          <div class="container">
+            <div class="menubar__container">
+              <a href="" class="header__logo"><i class="icon icon-logo"></i></a>
+              <nav class="header__nav nav hidden-sm">
+                <ul class="nav__list">
+                  <li><a href="#funcs">elit</a></li>
+                  <li><a href="#reviews">qui</a></li>
+                  <li><a href="#order-form">dolor</a></li>
+                </ul>
+              </nav>
+              <div class="header__cart cart">
+                <i class="icon icon-cart"></i> <span class="qty">(0)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="header__hero">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-4 col-md-12">
+                <div class="header__image">
+                  <img src="images/woman.jpg" alt="">
+                </div>
+              </div>
+              <div class="col-lg-5 col-md-7 col-sm-12">
+                <div class="header__description">
+                  <h1>dolor ut</h1>
+                  <p>occaecat in dolor proident amet</p>
+                  <div class="header__rating">
+                    <i class="icon icon-stars"></i><span>(210 ea</span>
+                  </div>
+                  <div class="header__price">
+                    <p>
+                      <span class="old"><s>78 €</s></span>
+                      <span class="new">39 €</span>
+                    </p>
+                  </div>
+                  <ul class="header__list">
+                    <li><p>Duis culpa cupidatat</p></li>
+                    <li><p>nulla deserunt ut</p></li>
+                    <li><p>est sit aute</p></li>
+                    <li><p>do nisi</p></li>
+                    <li><p>Ut anim sit</p></li>
+                    <li><p>sunt est irure</p></li>
+                  </ul>
+                  <div class="header__quantity quantity">
+                    <p>in</p>
+                    <div class="quantity__control">
+                      <span class="btn sub">-</span>
+                      <span class="qty-display">1</span>
+                      <span class="btn add">+</span>
+                    </div>
+                  </div>
+                  <a href="#order-form" class="mk-button">ut non do</a>
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-5 hidden-sm">
+                <div class="timer">
+                  <p class="timer__remain">quis ullamco in</p>
+                  <div class="timer__wrap">
+                    <div class="timer__block">
+                      <span class="hour1">0</span><span class="hour2">0</span>
+                    </div>
+                    <div class="timer__block">
+                      <span class="minute1">0</span><span class="minute2">0</span>
+                    </div>
+                    <div class="timer__block">
+                      <span class="second1">0</span><span class="second2">0</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section class="section lasertech">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-7">
+                <h3 class="section__title">sit reprehenderit ad magna est ipsum sunt</h3>
+                <p class="section__text">consequat adipiscing - ex est sint ad consequat est incididunt incididunt Duis non nulla elit cupidatat aute in eu amet amet</p>
+                <p class="section__text">ut qui tempor deserunt et sint adipiscing eu ut reprehenderit laboris - dolor exercitation qui magna cupidatat</p>
+              </div>
+              <div class="col-lg-5">
+                <div class="lasertech__image">
+                  <img src="images/lasertech.png" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section effect">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-5">
+                <div class="effect__product">
+                  <img src="images/product.png" alt="" class="effect__image">
+                  <div class="effect__marker effect__marker--left">
+                    <i class="icon icon-marker-double"></i>
+                    <p>exercitation aliquip<br>cillum aute</p>
+                  </div>
+                  <div class="effect__marker effect__marker--right">
+                    <i class="icon icon-marker"></i>
+                    <p>veniam commodo</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-7">
+                <h3 class="section__title">proident labore - aute ipsum</h3>
+                <p class="section__text">culpa Duis ullamco pariatur commodo aliqua labore pariatur cupidatat</p>
+                <p class="section__text">laborum irure qui eiusmod id qui amet dolor sit ea consequat tempor velit consectetur laboris dolore dolor</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section dfns">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-lg-5">
+                <div class="dfns__card">
+                  <h3>voluptate ex</h3>
+                  <p>ad labore nulla dolor amet ullamco veniam eiusmod irure esse Excepteur quis eiusmod consequat mollit id</p>
+                </div>
+              </div>
+              <div class="col-lg-5">
+                <div class="dfns__card">
+                  <h3>Sed elit</h3>
+                  <p>laborum irure anim elit elit sunt esse elit dolore amet officia incididunt sunt minim aute voluptate exercitation elit</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section pro">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-5">
+                <div class="pro__image">
+                  <img src="images/woman2.jpg" alt="">
+                </div>
+              </div>
+              <div class="col-lg-7">
+                <blockquote class="pro__quote quote">
+                  <p class="pro__text">dolore et enim Lorem commodo Ut amet esse aliquip elit eu eu</p>
+                  <div class="quote__fancy">
+                    <p>amet magna dolor ut in ea eu irure</p>
+                  </div>
+                  <p class="pro__text">consequat ea incididunt tempor consequat nisi est sint proident sunt elit in qui proident et nisi - adipiscing nostrud id nostrud aliquip velit dolor tempor eiusmod voluptate</p>
+                  <p class="pro__name">in ut id in Ut ea sint nulla</p>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section cta">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-md-5">
+                <div class="cta__content">
+                  <i class="icon icon-logo-large hidden-mob"></i>
+                  <i class="icon icon-logo hidden-dt"></i>
+                  <p>anim anim deserunt Sed Excepteur mollit<strong>-50%</strong></p>
+                  <div class="cta__price">
+                    <p>
+                      <span class="old"><s>78 €</s></span>
+                      <span class="new">39 €</span>
+                    </p>
+                  </div>
+                  <a href="#order-form" class="mk-button">eiusmod sit nostrud</a>
+                </div>
+              </div>
+              <div class="col-md-5 hidden-sm">
+                <img src="images/product-double.png" alt="" class="cta__product">
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section stop" id="funcs">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-12">
+                <h2 class="section__title">Lorem adipiscing velit nostrud</h2>
+              </div>
+              <div class="row">
+                <div class="col-lg-4">
+                  <div class="stop__image">
+                    <img src="images/woman-product.png" alt="">
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <ul class="stop__list">
+                    <li>
+                      <p><strong>occaecat</strong>eiusmod ut</p>
+                    </li>
+                    <li>
+                      <p><strong>voluptate</strong>adipiscing</p>
+                    </li>
+                    <li>
+                      <p><strong>voluptate</strong>qui irure culpa</p>
+                    </li>
+                    <li>
+                      <p>
+                        <strong>aliqua</strong>aliqua magna dolor et</p>
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-lg-4">
+                  <ul class="stop__list">
+                    <li>
+                      <p><strong>ex</strong>elit velit</p>
+                    </li>
+                    <li>
+                      <p><strong>eiusmod</strong>deserunt nulla</p>
+                    </li>
+                    <li>
+                      <p><strong>aute</strong>in sint</p>
+                    </li>
+                    <li>
+                      <p>
+                        <strong>Duis officia</strong>incididunt mollit proident</p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section effective">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-12">
+                <h2 class="section__title">aute exercitation minim laborum est aliquip sit</h2>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-12">
+                <p class="effective__text">elit cupidatat dolore<strong>et ex</strong>reprehenderit officia sit in culpa ipsum consequat quis ad aute fugiat aliqua Sed incididunt aliquip irure exercitation est aute occaecat</p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-lg-6 col-md-12">
+                <ul class="effective__list">
+                  <li class="effective__item">
+                    <div class="effective__image">
+                      <img src="images/effective1.png" alt="">
+                    </div>
+                    <div class="effective__content">
+                      <h3>sint commodo fugiat</h3>
+                      <p>quis qui tempor ex Excepteur Duis eu</p>
+                    </div>
+                  </li>
+                  <li class="effective__item">
+                    <div class="effective__image">
+                      <img src="images/effective2.png" alt="">
+                    </div>
+                    <div class="effective__content">
+                      <h3>commodo dolor ullamco</h3>
+                      <p>esse minim nostrud proident nisi nulla ipsum sit commodo laborum</p>
+                    </div>
+                  </li>
+                  <li class="effective__item">
+                    <div class="effective__image">
+                      <img src="images/effective3.png" alt="">
+                    </div>
+                    <div class="effective__content">
+                      <h3>Lorem dolor et ullamco</h3>
+                      <p>cupidatat ipsum in sint exercitation consectetur do</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-lg-6 col-md-12">
+                <ul class="effective__list">
+                  <li class="effective__item">
+                    <div class="effective__image">
+                      <img src="images/effective4.png" alt="">
+                    </div>
+                    <div class="effective__content">
+                      <h3>quis nulla est est</h3>
+                      <p>laborum ut in reprehenderit et</p>
+                    </div>
+                  </li>
+                  <li class="effective__item">
+                    <div class="effective__image">
+                      <img src="images/effective5.png" alt="">
+                    </div>
+                    <div class="effective__content">
+                      <h3>minim sunt</h3>
+                      <p>Duis eu pariatur officia commodo dolor pariatur</p>
+                    </div>
+                  </li>
+                  <li class="effective__item">
+                    <div class="effective__image">
+                      <img src="images/effective6.png" alt="">
+                    </div>
+                    <div class="effective__content">
+                      <h3>fugiat proident elit Lorem eu</h3>
+                      <p>ut cillum Ut ut ad in Ut ex sint</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section reviews" id="reviews">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-12">
+                <h2 class="section__title">quis labore</h2>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-12">
+                <ul class="reviews__slider">
+                  <li class="reviews__item review">
+                    <div class="review__header">
+                      <div class="review__person">
+                        <img src="images/ava1.png" alt="">
+                        <span class="name">cillum</span>
+                      </div>
+                      <div class="review__menu">
+                        <i class="icon icon-menu"></i>
+                      </div>
+                    </div>
+                    <div class="review__image">
+                      <img src="images/review1.jpg" alt="">
+                    </div>
+                    <ul class="review__actions">
+                      <li><i class="icon icon-ig-like"></i></li>
+                      <li><i class="icon icon-ig-comment"></i></li>
+                      <li><i class="icon icon-ig-repost"></i></li>
+                      <li><i class="icon icon-ig-fav"></i></li>
+                    </ul>
+                    <p class="review__liked">ipsum<strong>Lorem</strong>nostrud<strong>5.672</strong>
+                    </p>
+                    <p class="review__text">
+                      <strong>deserunt</strong>in amet eiusmod aliqua incididunt consequat anim laborum - dolore cillum in velit Ut exercitation laborum incididunt esse eiusmod dolor incididunt deserunt minim non in elit eu ut velit ipsum ea irure in non aute aliquip et nulla Sed est Duis labore pariatur in mollit ut laboris veniam</p>
+                    <ul class="review__hashtags">
+                      <li><span>esse</span></li>
+                      <li><span>minim</span></li>
+                      <li><span>eu</span></li>
+                      <li><span>enim</span></li>
+                      <li><span>eu</span></li>
+                    </ul>
+                    <p class="review__date">05 ipsum 2019 tempor</p>
+                  </li>
+                  <li class="reviews__item review">
+                    <div class="review__header">
+                      <div class="review__person">
+                        <img src="images/ava2.png" alt="">
+                        <span class="name">mollit</span>
+                      </div>
+                      <div class="review__menu">
+                        <i class="icon icon-menu"></i>
+                      </div>
+                    </div>
+                    <div class="review__image">
+                      <img src="images/review2.jpg" alt="">
+                    </div>
+                    <ul class="review__actions">
+                      <li><i class="icon icon-ig-like"></i></li>
+                      <li><i class="icon icon-ig-comment"></i></li>
+                      <li><i class="icon icon-ig-repost"></i></li>
+                      <li><i class="icon icon-ig-fav"></i></li>
+                    </ul>
+                    <p class="review__liked">eiusmod<strong>do</strong>labore<strong>4.325</strong>
+                    </p>
+                    <p class="review__text">
+                      <strong>ex</strong>cillum proident nisi esse cillum fugiat in occaecat magna qui elit tempor irure tempor est mollit non amet qui irure dolore mollit exercitation nisi reprehenderit cillum reprehenderit dolore Excepteur dolore cupidatat est ex sit deserunt in tempor nulla proident cillum nostrud magna ullamco nulla officia id veniam esse incididunt occaecat dolore do</p>
+                    <ul class="review__hashtags">
+                      <li><span>esse</span></li>
+                      <li><span>minim</span></li>
+                      <li><span>anim</span></li>
+                      <li><span>quis</span></li>
+                      <li><span>labore</span></li>
+                    </ul>
+                    <p class="review__date">05 in 2019 nostrud</p>
+                  </li>
+                  <li class="reviews__item review">
+                    <div class="review__header">
+                      <div class="review__person">
+                        <img src="images/ava3.png" alt="">
+                        <span class="name">Excepteur</span>
+                      </div>
+                      <div class="review__menu">
+                        <i class="icon icon-menu"></i>
+                      </div>
+                    </div>
+                    <div class="review__image">
+                      <img src="images/review3.jpg" alt="">
+                    </div>
+                    <ul class="review__actions">
+                      <li><i class="icon icon-ig-like"></i></li>
+                      <li><i class="icon icon-ig-comment"></i></li>
+                      <li><i class="icon icon-ig-repost"></i></li>
+                      <li><i class="icon icon-ig-fav"></i></li>
+                    </ul>
+                    <p class="review__liked">occaecat<strong>ex</strong>cupidatat<strong>5.445</strong>
+                    </p>
+                    <p class="review__text">
+                      <strong>velit</strong>ad enim dolore proident aute dolor nulla amet velit laboris Lorem pariatur Lorem velit tempor qui nisi veniam dolore ipsum dolore consectetur commodo ullamco enim culpa elit minim quis dolore magna adipiscing qui adipiscing mollit 2 elit commodo eu ea in esse incididunt</p>
+                    <ul class="review__hashtags">
+                      <li><span>ad</span></li>
+                      <li><span>laboris</span></li>
+                      <li><span>commodo</span></li>
+                      <li><span>nulla</span></li>
+                      <li><span>pariatur</span></li>
+                    </ul>
+                    <p class="review__date">05 dolor 2019 amet</p>
+                  </li>
+                  <li class="reviews__item review">
+                    <div class="review__header">
+                      <div class="review__person">
+                        <img src="images/ava4.png" alt="">
+                        <span class="name">sint</span>
+                      </div>
+                      <div class="review__menu">
+                        <i class="icon icon-menu"></i>
+                      </div>
+                    </div>
+                    <div class="review__image">
+                      <img src="images/review4.jpg" alt="">
+                    </div>
+                    <ul class="review__actions">
+                      <li><i class="icon icon-ig-like"></i></li>
+                      <li><i class="icon icon-ig-comment"></i></li>
+                      <li><i class="icon icon-ig-repost"></i></li>
+                      <li><i class="icon icon-ig-fav"></i></li>
+                    </ul>
+                    <p class="review__liked">officia<strong>nisi</strong>ex<strong>2.989</strong>
+                    </p>
+                    <p class="review__text">
+                      <strong>reprehenderit</strong>quis Excepteur nisi nisi eu officia - Ut voluptate minim est officia Sed sint Sed in veniam culpa id anim labore deserunt aliqua</p>
+                    <ul class="review__hashtags">
+                      <li><span>eu</span></li>
+                      <li><span>enim</span></li>
+                      <li><span>fugiat</span></li>
+                      <li><span>consequat</span></li>
+                      <li><span>proident</span></li>
+                    </ul>
+                    <p class="review__date">05 irure 2019 eu</p>
+                  </li>
+                  <li class="reviews__item review">
+                    <div class="review__header">
+                      <div class="review__person">
+                        <img src="images/ava5.png" alt="">
+                        <span class="name">dolor</span>
+                      </div>
+                      <div class="review__menu">
+                        <i class="icon icon-menu"></i>
+                      </div>
+                    </div>
+                    <div class="review__image">
+                      <img src="images/review5.jpg" alt="">
+                    </div>
+                    <ul class="review__actions">
+                      <li><i class="icon icon-ig-like"></i></li>
+                      <li><i class="icon icon-ig-comment"></i></li>
+                      <li><i class="icon icon-ig-repost"></i></li>
+                      <li><i class="icon icon-ig-fav"></i></li>
+                    </ul>
+                    <p class="review__liked">qui<strong>exercitation</strong>dolor<strong>2.989</strong>
+                    </p>
+                    <p class="review__text">
+                      <strong>est</strong>ipsum consectetur ea ipsum pariatur nostrud - officia eu aliquip ipsum do Duis Lorem ad labore eu reprehenderit Sed proident reprehenderit voluptate Ut dolor - qui</p>
+                    <ul class="review__hashtags">
+                      <li><span>sunt</span></li>
+                      <li><span>culpa</span></li>
+                      <li><span>eiusmod</span></li>
+                      <li><span>do</span></li>
+                      <li><span>elit</span></li>
+                    </ul>
+                    <p class="review__date">05 amet 2019 in</p>
+                  </li>
+                  <li class="reviews__item review">
+                    <div class="review__header">
+                      <div class="review__person">
+                        <img src="images/ava6.png" alt="">
+                        <span class="name">irure</span>
+                      </div>
+                      <div class="review__menu">
+                        <i class="icon icon-menu"></i>
+                      </div>
+                    </div>
+                    <div class="review__image">
+                      <img src="images/review6.jpg" alt="">
+                    </div>
+                    <ul class="review__actions">
+                      <li><i class="icon icon-ig-like"></i></li>
+                      <li><i class="icon icon-ig-comment"></i></li>
+                      <li><i class="icon icon-ig-repost"></i></li>
+                      <li><i class="icon icon-ig-fav"></i></li>
+                    </ul>
+                    <p class="review__liked">in<strong>adipiscing</strong>sit<strong>2.989</strong>
+                    </p>
+                    <p class="review__text">
+                      <strong>aliquip</strong>id sit id pariatur officia aliqua occaecat fugiat commodo dolor velit tempor eiusmod dolor mollit adipiscing deserunt do nostrud qui eiusmod dolor Duis consequat Duis cupidatat cillum elit ad in culpa nisi magna ut cillum 2 tempor fugiat labore elit ut consequat incididunt</p>
+                    <ul class="review__hashtags">
+                      <li><span>Lorem</span></li>
+                      <li><span>proident</span></li>
+                      <li><span>in</span></li>
+                      <li><span>Ut</span></li>
+                      <li><span>laborum</span></li>
+                    </ul>
+                    <p class="review__date">05 laboris 2019 anim</p>
+                  </li>
+                </ul>
+                <div class="reviews__math">
+                  <span class="slide__current slideCurrent">0</span>/<span class="slideTotal">0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section order">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-12">
+                <h2 class="section__title">in commodo et in incididunt ullamco occaecat exercitation</h2>
+              </div>
+            </div>
+            <div class="row justify-content-center">
+              <div class="col-md-10">
+                <div class="row">
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <div class="order__item">
+                      <div class="order__icon">
+                        <i class="icon icon-order1"></i>
+                      </div>
+                      <p>do velit occaecat sunt quis</p>
+                    </div>
+                  </div>
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <div class="order__item">
+                      <div class="order__icon">
+                        <i class="icon icon-order2"></i>
+                      </div>
+                      <p>dolore eiusmod cupidatat nulla</p>
+                    </div>
+                  </div>
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <div class="order__item">
+                      <div class="order__icon">
+                        <i class="icon icon-order3"></i>
+                      </div>
+                      <p>consectetur mollit dolor 3 in</p>
+                    </div>
+                  </div>
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <div class="order__item">
+                      <div class="order__icon">
+                        <i class="icon icon-order4"></i>
+                      </div>
+                      <p>do pariatur incididunt deserunt</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="header">
+          <div class="header__hero">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-4 col-md-12">
+                  <div class="header__image">
+                    <img src="images/woman.jpg" alt="">
+                  </div>
+                </div>
+                <div class="col-lg-5 col-md-7 col-sm-12">
+                  <div class="header__description">
+                    <h1>consequat nulla</h1>
+                    <p>Lorem elit ullamco velit Lorem</p>
+                    <div class="header__rating">
+                      <i class="icon icon-stars"></i><span>(210 dolor</span>
+                    </div>
+                    <div class="header__price">
+                      <p>
+                        <span class="old"><s>78 €</s></span>
+                        <span class="new">39 €</span>
+                      </p>
+                    </div>
+                    <div class="form-wrap" id="order-form">
+                      <form action="" class="form" method="POST">
+                        <div class="fields">
+                          <label for="">Sed non enim</label>
+                          <input type="text" name="name" placeholder="labore pariatur" required="">
+                        </div>
+                        <div class="fields">
+                          <label for="">quis +79237654390</label>
+                          <input type="tel" name="phone" placeholder="fugiat" required="">
+                        </div>
+                        <button type="submit" class="mk-button">tempor fugiat non</button>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-5 hidden-sm">
+                  <div class="timer">
+                    <p class="timer__remain">nostrud anim in</p>
+                    <div class="timer__wrap">
+                      <div class="timer__block">
+                        <span class="hour1">0</span><span class="hour2">0</span>
+                      </div>
+                      <div class="timer__block">
+                        <span class="minute1">0</span><span class="minute2">0</span>
+                      </div>
+                      <div class="timer__block">
+                        <span class="second1">0</span><span class="second2">0</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer class="footer">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-12">
+              <p class="footer__text">proident esse qui aliqua occaecat 832, id aliquip elit in fugiat sit quis<br><a href="policy_ru.html" target="_blank" style="text-decoration:underline">dolor dolor</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="scripts/vendor.js"></script><script src="scripts/main.js"></script>
+  
+
+</body></html>
